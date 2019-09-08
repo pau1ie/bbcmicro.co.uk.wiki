@@ -15,9 +15,11 @@ Install the following programs. Consider using the package manager for your oper
 
 Create a directory in a convenient location to host the code. Start up your favourite command line interface and change to the directory. Run the following commands (If the command doesn't work with an error like "Command not found", then check the documentation for your operating system and add the command to the path, or supply the full path to the command.
 
-`git clone https://github.com/pau1ie/bbcmicro.co.uk.git`
-`cd bbcmicro.co.uk`
-`vagrant up`
+```
+git clone https://github.com/pau1ie/bbcmicro.co.uk.git
+cd bbcmicro.co.uk
+vagrant up
+```
 
 Point your browser at [http://localhost:8080](http://localhost:8080), and you should be able to see a copy of the website.
 
