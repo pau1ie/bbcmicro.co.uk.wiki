@@ -14,7 +14,7 @@ Having a package manager makes it much easier to manage software - keep it up to
 
 ### Install the software
 
-Install the following programs. Consider using the package manager for your operating system to do this as this will make it easier to keep this software up to date in the long term:
+Install the following programs. If you installed the package manager above, use that. If not, then you can download and install them from their websites.
 
 * [Vagrant](https://www.vagrantup.com)
 * [Virtualbox](https://www.virtualbox.org/)
