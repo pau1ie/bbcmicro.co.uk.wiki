@@ -2,7 +2,7 @@ Developers should have a copy of the bbcmicro website to play with. This walks t
 
 ## Requirements
 
-A computer running an operating system capable of running the programs below (Windows, Mc and Linux are all capable) with about 1G spare memory and 10g space disc space.
+A computer running an operating system capable of running the programs below (Windows, Mc and Linux are all capable) with about 1G spare memory and 10G spare disc space.
 
 Install the following programs. Consider using the package manager for your operating system to do this as this will make it easier to keep this software up to date in the long term:
 
