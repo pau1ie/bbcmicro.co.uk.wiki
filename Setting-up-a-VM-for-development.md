@@ -4,6 +4,16 @@ Developers should have a copy of the bbcmicro website to play with. This walks t
 
 A computer running an operating system capable of running the programs below (Windows, Mc and Linux are all capable) with about 1G spare memory and 10G spare disc space.
 
+### Optional Step - Install a package manager
+
+Having a package manager makes it much easier to manage software - keep it up to date, remember what you have, and uninstall it when you have finished with it. 
+
+* Windows: [Chocolatey](https://chocolatey.org/)
+* Mac: [Homebrew](https://brew.sh/)
+* Linux: Whatever comes with your distribution, e.g. apt for Debian/Ubuntu or Yum for Centos/Suse/Fedora.
+
+### Install the software
+
 Install the following programs. Consider using the package manager for your operating system to do this as this will make it easier to keep this software up to date in the long term:
 
 * [Vagrant](https://www.vagrantup.com)
